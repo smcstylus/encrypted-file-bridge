@@ -1,0 +1,9 @@
+# Remix Icon SVGs (third party, see NOTICE); the app icon and the two glyphs drawn for this project stay ours
+assets/icons/*.svg                          linguist-vendored
+assets/icons/smcstylus-crd-bridge.svg       -linguist-vendored
+assets/icons/linux-penguin.svg              -linguist-vendored
+assets/icons/raspberry-pi-board.svg         -linguist-vendored
+# lock file written by uv
+uv.lock                                     linguist-generated
+# release packages
+dist/**                                     binary linguist-generated

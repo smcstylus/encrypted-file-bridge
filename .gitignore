@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+# the packages are attached to the GitHub release of each version, not committed (62-85 MB each)
+dist/
+*.egg-info/
+*.log
+.DS_Store
+# app profiles and secrets never belong here
+settings.json
+network.json
+tunnel.json
+application.lock
+.smcstylus-partials/
+*.key
+.env
+.env.*

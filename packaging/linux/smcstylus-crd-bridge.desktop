@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=SMCstylus CRD Bridge
+GenericName=File Transfer
+Comment=Send files and folders between paired devices, end-to-end encrypted
+Exec=smcstylus-crd-bridge
+Icon=smcstylus-crd-bridge
+Terminal=false
+Categories=Network;FileTransfer;Qt;
+Keywords=file;folder;transfer;relay;bridge;pairing;encrypted;
+StartupNotify=true
+StartupWMClass=smcstylus-crd-bridge

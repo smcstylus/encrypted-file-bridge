@@ -1,0 +1,60 @@
+.TH SMCSTYLUS-CRD-BRIDGE 1 "October 2026" "SMCstylus CRD Bridge" "User Commands"
+.SH NAME
+smcstylus-crd-bridge \- send files and folders between paired devices through an encrypted relay
+.SH SYNOPSIS
+.B smcstylus-crd-bridge
+.RB [ \-\-demo ]
+.RB [ \-\-profile
+.IR dir ]
+.RB [ \-\-upload
+.IR path " ...]"
+.SH DESCRIPTION
+.B smcstylus-crd-bridge
+is a desktop application that sends files and folders between paired Linux and
+Windows devices. One device runs the relay (Server + Client); the others connect
+to it as clients, over the local network or through an optional Cloudflare quick
+tunnel. Devices pair with a one-use invitation that expires after five minutes
+and must be approved on the inviting device. File names, folder manifests and
+file contents are encrypted end to end with AES-GCM; every chunk and every file
+is checked with SHA-256, and interrupted transfers resume.
+.PP
+Only one window runs per profile: starting the command again hands its
+.B \-\-upload
+paths to the running window, which stages them until recipients are selected
+and
+.B Send
+is pressed.
+.SH OPTIONS
+.TP
+.B \-\-demo
+Show the interface with sample devices and transfers. No network service is
+started; the theme and the device name still come from the profile.
+.TP
+.BI \-\-profile " dir"
+Use
+.I dir
+for the settings and the device identity instead of
+.IR ~/.config/smcstylus-crd-bridge .
+.TP
+.BI \-\-upload " path ..."
+Stage these files or folders for sending.
+.TP
+.BR \-h ", " \-\-help
+Show a short help and exit.
+.SH FILES
+.TP
+.I ~/.config/smcstylus-crd-bridge/settings.json
+Connection settings, including the relay access key.
+.TP
+.I ~/.config/smcstylus-crd-bridge/network.json
+Device identity, trusted pair keys, pending outgoing work and receipts.
+Keep the profile private and never share it between devices.
+.TP
+.I <receiving folder>/.smcstylus-partials
+Partial data of unfinished incoming transfers.
+.SH SEE ALSO
+Documentation: https://github.com/smcstylus/encrypted-file-bridge
+.SH AUTHOR
+Mihai Calin Simion <simion.mihai.calin@gmail.com>, https://smcstylus.com
+.SH LICENSE
+GPL-3.0-or-later. See /usr/share/doc/smcstylus-crd-bridge/copyright.

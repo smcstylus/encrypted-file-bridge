@@ -1,0 +1,36 @@
+SMCstylus CRD Bridge
+Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com)
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+General Public License as published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY; see LICENSE.
+
+This application includes parts that come from others, each under its own licence:
+
+assets/icons/*-line.svg, assets/icons/*-fill.svg
+    Interface and platform icons from Remix Icon (https://remixicon.com).
+    Copyright (c) Remix Design. Released under the Apache License 2.0.
+    The SVG path data is unchanged; a few copies only change the fill colour.
+
+The application icon (assets/icons/smcstylus-crd-bridge.svg and .png) and the
+glyphs assets/icons/linux-penguin.svg and assets/icons/raspberry-pi-board.svg
+were drawn for this project and are covered by the GPL-3.0-or-later licence above.
+
+The ready-made binaries in dist/ (the .deb, the .tar.gz and the Windows .exe)
+are built with PyInstaller and bundle, unmodified:
+    - the Python 3.12 runtime (Python Software Foundation License);
+    - Qt 6 and Qt for Python (PySide6, Shiboken6), under the GNU Lesser General
+      Public License version 3 (https://www.qt.io/licensing). Qt's source code
+      is available from https://download.qt.io;
+    - cryptography (Apache 2.0 or BSD 3-Clause), websockets (BSD 3-Clause),
+      google-api-python-client, google-auth and google-auth-oauthlib
+      (Apache 2.0), and their dependencies listed in uv.lock, each under its
+      own licence;
+    - the PyInstaller bootloader (GPL 2.0 with the PyInstaller bootloader
+      exception, which allows distributing it with any program);
+    - on Linux, system libraries of Ubuntu 24.04 that Qt needs, under their
+      own licences.
+None of them is part of the source code in this repository.
+
+Cloudflared (https://github.com/cloudflare/cloudflared, Apache License 2.0) is
+not bundled: the optional installer in the app downloads the official release
+and checks its pinned SHA-256 checksum.
