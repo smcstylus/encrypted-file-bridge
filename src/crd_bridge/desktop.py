@@ -1,7 +1,7 @@
 # SMCstylus CRD Bridge – main window, widgets, themes and the --demo preview.
 #
-# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+# @copyright Copyright (c) 2026 Mihai-Călin SIMION
 # @license   GPL-3.0-or-later, see the LICENSE file
 # @link      https://github.com/smcstylus/encrypted-file-bridge
 from __future__ import annotations
@@ -1548,7 +1548,7 @@ class BridgeApp(QMainWindow):
     def _about(self) -> None:
         show_about_dialog(
             self, f"{APP_NAME} — About",
-            f"{APP_NAME}\nVersion {__version__}\n\nMihai Calin SIMION · www.smcstylus.com\n\n"
+            f"{APP_NAME}\nVersion {__version__}\n\nMihai-Călin SIMION · www.smcstylus.com\n\n"
             "Linux / Windows encrypted file and folder bridge.\n"
             "Pair devices before sending; use Help for setup and recovery.",
         )

@@ -1,7 +1,7 @@
 # SMCstylus CRD Bridge – live window wired to the relay, pairing, chat and tray.
 #
-# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+# @copyright Copyright (c) 2026 Mihai-Călin SIMION
 # @license   GPL-3.0-or-later, see the LICENSE file
 # @link      https://github.com/smcstylus/encrypted-file-bridge
 from __future__ import annotations
@@ -1220,7 +1220,7 @@ class LiveBridge(BridgeApp):
         from . import __version__
         show_about_dialog(
             self, f"{APP_NAME} — About",
-            f"{APP_NAME}\nVersion {__version__}\nMihai Calin SIMION · www.smcstylus.com\n\n"
+            f"{APP_NAME}\nVersion {__version__}\nMihai-Călin SIMION · www.smcstylus.com\n\n"
             "Encrypted file and folder transfers between paired devices.\n"
             "A retained Cloudflare Quick Tunnel keeps its URL while Cloudflared runs; use a managed WSS relay for stable deployment.",
         )

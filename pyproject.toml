@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "smcstylus-crd-bridge"
-version = "0.1.17"
+version = "0.1.18"
 description = "Secure cross-platform file and folder transfers through a multi-device relay"
 requires-python = ">=3.10"
 dependencies = ["PySide6-Essentials>=6.7", "websockets>=15.0.1,<16", "cryptography>=46,<51", "google-api-python-client>=2.0,<3", "google-auth-oauthlib>=1.2,<2"]

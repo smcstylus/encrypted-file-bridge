@@ -183,4 +183,4 @@ Turn off **Start at sign-in** and the file-manager action in **Connection settin
 
 GPL-3.0-or-later. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for the parts that come from others.
 
-© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+© Mihai-Călin SIMION · smcstylus@gmail.com · [www.smcstylus.com](https://www.smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)

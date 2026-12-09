@@ -1,7 +1,7 @@
 @rem SMCstylus CRD Bridge – optional per-user copy and Start-menu shortcut on Windows.
 @rem
-@rem @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-@rem @copyright Copyright (c) 2026 Mihai Calin Simion
+@rem @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+@rem @copyright Copyright (c) 2026 Mihai-Călin SIMION
 @rem @license   GPL-3.0-or-later, see the LICENSE file
 @rem @link      https://github.com/smcstylus/encrypted-file-bridge
 @echo off

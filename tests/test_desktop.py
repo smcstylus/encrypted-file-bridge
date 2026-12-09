@@ -1,7 +1,7 @@
 # SMCstylus CRD Bridge – tests for desktop.
 #
-# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+# @copyright Copyright (c) 2026 Mihai-Călin SIMION
 # @license   GPL-3.0-or-later, see the LICENSE file
 # @link      https://github.com/smcstylus/encrypted-file-bridge
 import os

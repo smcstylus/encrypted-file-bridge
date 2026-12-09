@@ -1,8 +1,8 @@
 #!/bin/bash
 # SMCstylus CRD Bridge – build the Ubuntu packages (.deb and .tar.gz) into dist/.
 #
-# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+# @copyright Copyright (c) 2026 Mihai-Călin SIMION
 # @license   GPL-3.0-or-later, see the LICENSE file
 # @link      https://github.com/smcstylus/encrypted-file-bridge
 #
@@ -68,7 +68,7 @@ mkdir -p "$DOC"
 } > "$DOC/copyright"
 gzip -9n -c "$CHANGELOG_SRC" > "$DOC/changelog.gz"
 # Debian changelog of the package itself (the upstream one is changelog.gz)
-MAINT="Mihai Calin Simion <simion.mihai.calin@gmail.com>"
+MAINT="Mihai-Călin SIMION <smcstylus@gmail.com>"
 {
     echo "$PKG ($VER-1) noble; urgency=medium"
     echo
